@@ -2,6 +2,8 @@
 
 Aplicación web para el monitoreo remoto de nodos sensores en automatización agrícola. Muestra en tiempo real las mediciones de cada nodo y permite consultar su historial en gráficos.
 
+**Demo:** https://alejogreco.github.io/espmote-app/
+
 ## Funcionalidades
 
 - Registro, inicio de sesión con email o Google y recuperación de contraseña.
